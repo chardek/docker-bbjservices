@@ -14,14 +14,22 @@ Third, they need to copy the `certificate.bls` file from the registered BLS serv
 
 ## Building
 
-We provide a `build.sh` script that will prompt the customer for a license server host (usually of the form <host>:<port>) and then build an image with the name "bbjservices". This is just a trivial shell script, so the customer can look at what the script does and handle it themselves.
+We provide a `build.sh` script that will prompt the customer for a license server host (usually of the form \<host\>:\<port\>) and then build an image with the name "bbjservices". This is just a trivial shell script, so the customer can look at what the script does and handle it themselves.
 
 If the customer wants to build the docker container manually, they just need to know ahead of time the license server host and what they want to name the image:
 
 ```sh
 docker build --tag <image name> --build-arg "license_server=<license server host>" .
+
 ```
 
 ## Running
 
 Once the docker image has been built, running it is straight-forward. The image exposes port `8888` for the BBjServices web server, but the customer may want other ports accessible depending on their use case. The customer may also want some persistent directories. Exactly how they want that configured would depend entirely on their deployment setup.
+
+
+
+
+
+
+
